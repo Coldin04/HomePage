@@ -9,6 +9,7 @@ canonical: https://cold04.com/
 ---
 {% listRow %}
 
+{% iconLink "fa-regular fa-lemon", "LemoFizz·柠糖", "https://lemofizz.com" %}
 {% iconLink "fa-solid fa-book", "笔记", "https://note.cold04.com" %}
 {% iconLink "fa-solid fa-blog", "博客", "https://blog.cold04.com" %}
 {% iconLink "fab fa-github", "Github", "https://github.com/coldin04" %}
